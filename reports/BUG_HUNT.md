@@ -1,6 +1,6 @@
 # Bug hunt
 
-_Last run: 2026-12-02 17:36 UTC_
+_Last run: 2026-12-03 21:47 UTC_
 
 **Clean build:** 325/325 test runs pass across 5 browser projects (chromium, firefox, webkit, mobile-chrome, mobile-safari); 3 skipped by design.  
 **Planted UI bugs caught:** 9/9.  
